@@ -80,7 +80,7 @@ rand = "0.8"
 base64 = "0.22"
 
 # Storage
-rusqlite = { version = "0.44", features = ["bundled"] }
+rusqlite = { version = "0.41", features = ["bundled"] }
 
 # Async storage backends (feature-gated in conflux-store)
 # Note: sqlx is declared directly in conflux-store to avoid sqlite version conflicts
