@@ -113,7 +113,7 @@ pub fn serialize<T: Serialize>(value: &T, format: OutputFormat) -> Result<String
             Ok(xml)
         }
         OutputFormat::Hcl => {
-            // hcl-rs serialization. We convert through JSON.
+            // HCL is written by hand below. We convert through JSON.
             let json = serde_json::to_value(value)?;
             let hcl = json_to_hcl(&json);
             Ok(hcl)
