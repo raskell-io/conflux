@@ -130,9 +130,8 @@ pub struct SigningKey {
 impl SigningKey {
     /// Generates a new random signing key.
     pub fn generate() -> Self {
-        let mut rng = rand::thread_rng();
         Self {
-            inner: DalekSigningKey::generate(&mut rng),
+            inner: DalekSigningKey::from_bytes(&rand::random()),
         }
     }
 

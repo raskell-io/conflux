@@ -19,7 +19,7 @@ authors = ["Conflux Contributors"]
 license = "Apache-2.0"
 repository = "https://github.com/raskell-io/conflux"
 homepage = "https://github.com/raskell-io/conflux"
-rust-version = "1.85"
+rust-version = "1.95"
 
 [workspace.dependencies]
 # Async runtime
@@ -39,10 +39,8 @@ async-trait = "0.1"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 serde_yaml = "0.9"
-toml = "0.8"
+toml = "1"
 kdl = "6.0"
-quick-xml = { version = "0.37", features = ["serialize"] }
-hcl-rs = "0.18"
 
 # Logging and tracing
 tracing = "0.1"
@@ -77,12 +75,12 @@ sha2 = "0.10"
 hex = "0.4"
 
 # Cryptographic signing
-ed25519-dalek = { version = "2.1", features = ["serde", "pem", "rand_core"] }
+ed25519-dalek = { version = "3", features = ["serde", "pem"] }
 rand = "0.8"
 base64 = "0.22"
 
 # Storage
-rusqlite = { version = "0.33", features = ["bundled"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
 
 # Async storage backends (feature-gated in conflux-store)
 # Note: sqlx is declared directly in conflux-store to avoid sqlite version conflicts
