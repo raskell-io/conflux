@@ -1,15 +1,10 @@
 <div align="center">
 
 <p align="center">
-  <img src=".github/brand/conflux-icon.svg" alt="" width="96" height="96">
+  <a href="https://github.com/raskell-io/conflux">
+    <img src=".github/assets/banner.png" alt="Conflux, config coordination: Many writers, one consistent config." width="100%">
+  </a>
 </p>
-
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/conflux-wordmark-dark.svg">
-    <img alt="Conflux" src=".github/brand/conflux-wordmark-light.svg" height="56">
-  </picture>
-</h1>
 
 <p align="center">
   <em>Schema-aware config state coordination.</em><br>
@@ -26,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/raskell-io/conflux/discussions">Discussions</a> •
+  <a href="https://github.com/raskell-io/conflux/issues">Issues</a> •
   <a href="CONTRIBUTING.md">Contributing</a>
 </p>
 
@@ -340,7 +335,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for guidelines.
 
 ## Community
 
-- 💬 [Discussions](https://github.com/raskell-io/conflux/discussions) — Questions, ideas, show & tell
+- 💬 [Issues](https://github.com/raskell-io/conflux/issues): questions, ideas and bug reports
 - 🐛 [Issues](https://github.com/raskell-io/conflux/issues) — Bug reports and feature requests
 
 ## License
