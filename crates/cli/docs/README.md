@@ -5,7 +5,7 @@ Command-line interface for Conflux. Provides commands for managing configuration
 ## Installation
 
 ```bash
-cargo install conflux
+cargo install --git https://github.com/raskell-io/conflux conflux
 ```
 
 Or build from source:

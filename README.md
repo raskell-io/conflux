@@ -43,7 +43,7 @@ All core crates implemented. Ready for early testing and feedback.
 
 ```bash
 # Install
-cargo install conflux
+cargo install --git https://github.com/raskell-io/conflux conflux
 
 # Initialize a project
 conflux init --schema schema.toml
